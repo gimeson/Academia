@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Aluno - Academia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Cadastro de Aluno</h1>
+            <p>Academia</p>
+        </header>
+
+        <form id="formAluno">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" placeholder="Digite o nome do aluno">
+
+            <div class="linha">
+                <div>
+                    <label for="idade">Idade</label>
+                    <input type="number" id="idade" placeholder="Ex.: 25">
+                </div>
+                <div>
+                    <label for="peso">Peso (kg)</label>
+                    <input type="number" id="peso" step="0.1" placeholder="Ex.: 70.5">
+                </div>
+            </div>
+
+            <label for="altura">Altura (m)</label>
+            <input type="number" id="altura" step="0.01" placeholder="Ex.: 1.75">
+
+            <label for="objetivo">Objetivo</label>
+            <input type="text" id="objetivo" placeholder="Ex.: emagrecer ou ganhar massa muscular">
+
+            <section class="botoes">
+                <button type="button" id="btnIncluir" class="incluir">Incluir</button>
+                <button type="button" id="btnLimpar" class="limpar">Limpar</button>
+                <button type="button" id="btnDados" class="dados">Apresenta Dados</button>
+                <button type="button" id="btnSair" class="sair">Sair</button>
+            </section>
+        </form>
+
+        <p id="mensagem" role="status"></p>
+
+        <section class="consulta">
+            <h2>Alunos cadastrados</h2>
+            <button type="button" id="btnListar" class="listar">Consultar banco de dados</button>
+            <pre id="listaAlunos">Clique em "Consultar banco de dados" para visualizar os registros.</pre>
+        </section>
+    </main>
+
+    <dialog id="janelaJson">
+        <h2>Dados do aluno em JSON</h2>
+        <pre id="conteudoJson"></pre>
+        <button type="button" id="btnFechar">Fechar</button>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>
